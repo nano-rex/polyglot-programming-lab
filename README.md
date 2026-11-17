@@ -40,6 +40,8 @@ Polyglot Programming Lab is a practical programming-languages course. It starts 
 - **ABSYS** - abstract systems modeling and formal problem solving.
 - **ALF** - logic-functional programming and declarative computation.
 - **COBOL** - business data processing and dependable batch systems.
+- **Lean** - theorem proving, dependent types, and verified functional programs.
+- **Bend** - massively parallel functional programming on CPUs and GPUs.
 
 Each track follows the same 10-chapter map so concepts can be compared rather than memorized in isolation. The original SQLite CRUD examples are preserved in `examples/<language>/` as the starting point for the persistence chapter and capstone.
 

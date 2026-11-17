@@ -35,5 +35,7 @@ window.courseTracks = {
   datalog:['Datalog','Declarative rules, recursive queries, and knowledge graphs','datalog'],
   absys:['ABSYS','Abstract systems modeling and formal problem solving','absys'],
   alf:['ALF','Logic-functional programming and declarative computation','alf'],
-  cobol:['COBOL','Business data processing and dependable batch systems','cobol']
+  cobol:['COBOL','Business data processing and dependable batch systems','cobol'],
+  lean:['Lean','Theorem proving, dependent types, and verified functional programs','lean'],
+  bend:['Bend','Massively parallel functional programming on CPUs and GPUs','bend']
 };
